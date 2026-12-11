@@ -32,18 +32,18 @@ On 9 and 26 Dec `routingErrors` contains `outsideServicePeriod`. On 10 and 25 De
 - `npx eslint src/components/ItineraryList`: no errors
 
 ## Screenshots
-![9 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-09-0900-before.png)
-![9 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-09-0900-after.png)
-![9 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-09-12-0200-no-service.png)
-![10 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-10-0900-before.png)
-![10 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-10-0900-after.png)
-![10 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-10-12-0200-no-service.png)
-![25 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-25-0900-before.png)
-![25 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-25-0900-after.png)
-![25 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-25-12-0200-no-service.png)
-![26 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-26-0900-before.png)
-![26 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-12-26-0900-after.png)
-![26 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/abc193eecc21ca57dc6017a60bc06d087a4f9a4d/docs/progress3/2026-26-12-0200-no-service.png)
+![9 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-09-0900-before.png)
+![9 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-09-0900-after.png)
+![9 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-09-0200-no-service.png)
+![10 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-10-0900-before.png)
+![10 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-10-0900-after.png)
+![10 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-10-0200-no-service.png)
+![25 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-25-0900-before.png)
+![25 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-25-0900-after.png)
+![25 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-25-0200-no-service.png)
+![26 Dec before](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-26-0900-before.png)
+![26 Dec after](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-26-0900-after.png)
+![26 Dec no service](https://github.com/shuheng0330/OpenTripPlanner/blob/27c6f9ab591364885fa3f666c2f212c0aa8545f4/docs/progress3/2026-12-26-0200-no-service.png)
 
 
 ## Limitation
