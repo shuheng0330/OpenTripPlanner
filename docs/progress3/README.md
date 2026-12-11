@@ -7,7 +7,7 @@ When the selected date is outside the transit service loaded into the graph, the
 - Graph build date: 12/11/2026 4:47:24 PM
 - `build-config.json`: `transitServiceStart: -P1D`, `transitServiceEnd: P14D`
 - Loaded window: 10 Dec to 25 Dec 2026
-- Trip: 45.515, -122.675 to 45.535, -122.675
+- Trip: 45.515 -122.675 to 45.535 -122.675
 - Time: 9:00 AM, except where stated
 
 ## Test table
