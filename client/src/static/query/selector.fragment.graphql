@@ -3,7 +3,6 @@
     nextPageCursor
     routingErrors {
         code
-        description
     }
     tripPatterns {
         aimedStartTime
