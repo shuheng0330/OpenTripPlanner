@@ -26,7 +26,6 @@ When the selected date is outside the transit service loaded into the graph, the
 | 8 | 25 Dec, 2:00 AM | none / none | not captured | No notice (`routingErrors: []`) | n/a | 2026-12-25-0200-no-service.png |
 | 9 | 23 Oct, 9:00 AM | foot / foot | not captured | Notice shown (before window) | n/a | 2026-10-23-0900-after-notice.png |
 | 10 | 11 Nov, 9:00 AM | foot / foot | not captured | Notice shown (before window) | n/a | 2026-11-11-0900-after-notice.png |
-| 11 | 10 Dec, 9:00 AM | foot / foot | not captured | Bus options, no notice (first day of window) | n/a | 2026-12-10-0900-after-no-notice.png |
 
 ## Server response
 - 9 and 26 Dec, 9:00 AM, access and egress foot: `routingErrors` contains `outsideServicePeriod`
@@ -73,7 +72,6 @@ Note: the 9 and 26 Dec response screenshots were taken before `description` was 
 ![23 Oct response, code only](2026-10-23-0900-response-code-only.png)
 ![11 Nov after](2026-11-11-0900-after-notice.png)
 ![11 Nov response, code only](2026-11-11-0900-response-code-only.png)
-![10 Dec after, no notice](2026-12-10-0900-after-no-notice.png)
 ![10 Dec response, code only](2026-12-10-0900-response-code-only.png)
 
 ## Limitation
@@ -89,5 +87,5 @@ Note: the 9 and 26 Dec response screenshots were taken before `description` was 
 - Graph built 11 Dec 2026, 4:47 PM. Loaded window: 10 to 25 Dec 2026.
 - 23 Oct and 11 Nov, 9:00 AM, access and egress foot: both dates are before the loaded window, so the walking route is shown with the notice, and `routingErrors` contains only `outsideServicePeriod`.
 - 10 Dec, 9:00 AM, access and egress foot (first day of the window): bus options are returned, no notice is shown, and `routingErrors` is empty.
-- Screenshots: 2026-10-23-0900-after-notice.png, 2026-10-23-0900-response-code-only.png, 2026-11-11-0900-after-notice.png, 2026-11-11-0900-response-code-only.png, 2026-12-10-0900-after-no-notice.png, 2026-12-10-0900-response-code-only.png
+- Screenshots: 2026-10-23-0900-after-notice.png, 2026-10-23-0900-response-code-only.png, 2026-11-11-0900-after-notice.png, 2026-11-11-0900-response-code-only.png, 2026-12-10-0900-response-code-only.png
 - The earlier 23 Oct bus result most likely came from a different graph build with a different loaded window. The build date of that graph is still to be confirmed with the teammate who tested it.
