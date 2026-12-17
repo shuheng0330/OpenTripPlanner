@@ -11,7 +11,6 @@ import { ErrorDisplay } from './ErrorDisplay.tsx';
 import { NoResultsDisplay } from './NoResultsDisplay.tsx';
 import { OutsideServicePeriodNotice } from './OutsideServicePeriodNotice.tsx';
 
-
 export function ItineraryListContainer({
   tripQueryResult,
   selectedTripPatternIndexes,
