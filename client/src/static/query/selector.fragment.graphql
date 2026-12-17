@@ -1,6 +1,9 @@
 {
     previousPageCursor
     nextPageCursor
+    routingErrors {
+        code
+    }
     tripPatterns {
         aimedStartTime
         aimedEndTime
